@@ -1,6 +1,6 @@
 # vis
 
-A Claude Code skill that turns a short YAML spec into a picture. One command, four kinds:
+**Tell Claude "draw this repo" and get a picture you can share.** Claude writes a short YAML spec, and this skill renders it. One command, four kinds:
 
 | kind | what | output |
 |---|---|---|
@@ -50,3 +50,7 @@ The PNG is taken with headless Chrome, Edge or Chromium (found automatically; `V
 | `.claude/skills/vis/scripts/vis.py` | The command. Reads `kind:` and hands sketch specs to archdraw |
 | `.../visdraw/` | `xref`, `mindmap`, `graph`: spec checks in Python, the page drawn by inline JavaScript |
 | `.../archdraw/` | `sketch`: layout, routing, cartoon SVG, 40 hand-made icons, PNG via headless browser |
+
+---
+
+Built with Claude Code by [Daun (Daniel) Lee](https://github.com/danielinjesus). See what else it helped build: [copilot.cloudaimarket.com](https://copilot.cloudaimarket.com)

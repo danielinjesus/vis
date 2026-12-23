@@ -69,7 +69,7 @@ All HTML is one self-contained file (no CDN), light and dark, works at phone wid
 
 7. Architecture diagrams go to the arch skill (2026-10-25)
 
-	- A real architecture or relationship diagram (start, end, groups, arrows, official icons, hover box, docs in a new tab) is drawn with C:\Users\aidan\.claude\skills\arch\SKILL.md
+	- A real architecture or relationship diagram (start, end, groups, arrows, official icons, hover box, docs in a new tab) is drawn with the separate `arch` skill (not in this repository)
 	- kind: sketch here is only a quick cartoon sketch of a repo.
 
 
